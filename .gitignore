@@ -1,0 +1,7 @@
+*.blend
+*.blend1
+index_before_*.html
+index_render_version.html
+blender/*_unused.py
+.DS_Store
+img/yuyeon/[12][0-9].jpg
